@@ -29,14 +29,6 @@ A console-based student grading system developed in C++ that allows users to man
 
 ---
 
-## 📦 File Structure
-
-student-grading-system/
-├── main.cpp # Main C++ source code
-└── README.md # Project documentation
-
----
-
 ## 🛠️ How to Compile and Run
 
 Make sure you have a C++ compiler like `g++` installed.
