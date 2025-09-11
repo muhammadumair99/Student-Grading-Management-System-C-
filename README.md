@@ -29,21 +29,6 @@ A console-based student grading system developed in C++ that allows users to man
 
 ---
 
-## 🛠️ How to Compile and Run
-
-Make sure you have a C++ compiler like `g++` installed.
-
-### Compile:
-g++ -o grading_system main.cpp
-Run:
-bash
-Copy
-Edit
-./grading_system    # On Linux/Mac
-grading_system.exe  # On Windows (if compiled with g++)
-
----
-
 ✅ Future Improvements
 Add password protection / user roles
 
